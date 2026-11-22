@@ -99,8 +99,9 @@ after every reboot / power cut.
    lsblk -f | grep -i crypto
    ```
    ```bash
-   sudo apt install clevis clevis-luks clevis-tpm2 clevis-initramfs
+   sudo apt update && sudo apt install clevis clevis-tpm2 clevis-dracut clevis-luks
    ```
+   https://ubuntu.com/server/docs/how-to/security/tpm-backed-luks-decryption-with-clevis/
    Bind the encrypted partition to the TPM. This will ask you for the encryption passphrase that should be in your password manager from installing Ubuntu.
    ```bash
    sudo clevis luks bind -d /dev/<luks-partition> tpm2 '{"pcr_bank":"sha256","pcr_ids":"7"}'
