@@ -166,13 +166,11 @@ services:
     depends_on:
       ollama:
         condition: service_healthy
-    user: "1000:1000"
     ports:
       - "0.0.0.0:3000:8080"
     environment:
       - OLLAMA_BASE_URL=http://ollama:11434
       - WEBUI_AUTH=true
-      - WEBUI_SECRET_KEY_FILE=/app/backend/data/.webui_secret_key
       # - DEFAULT_MODEL=qwen3.8-27b-bf16
     volumes:
       - open_webui_data:/app/backend/data
