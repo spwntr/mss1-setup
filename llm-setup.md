@@ -21,7 +21,7 @@ Deep troubleshooting, experiments, and extra stuff tried live: see
 Ordered sequence: (SSH key setup → encryption → repo adds → apt install → docker) these steps from README.md → ollama → ...
 
 ### 1.1 — Ollama compose file
-Path: `~/docker/ollama/compose.yml` — full file:
+Path: `~/docker/ollama/docker-compose.yml` — full file:
 
 ```yaml
 services:
